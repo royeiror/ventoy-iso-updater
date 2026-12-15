@@ -1,0 +1,7 @@
+# Datos locales de cada USB (inventario, caché, reportes)
+cache/
+reportes/
+estado.json
+enlaces.json
+registro.log
+*.part
